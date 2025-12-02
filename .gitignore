@@ -1,0 +1,4 @@
+*.pth
+*.npz
+__pycache__/
+*.png
